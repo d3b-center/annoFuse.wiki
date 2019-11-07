@@ -66,19 +66,3 @@
  
  Output : Project specific filtered fusion calls optional [summary plot like ](https://github.com/d3b-center/annoFuse/blob/master/vignettes/output.pdf)
  
-## Authors
-Krutika S. Gaonkar, Komal S. Rathi, Jaclyn N. Taroni, Jo Lynne Rokita
-
-## License
-
-This project is licensed under the MIT License 
-
-## Built With
-R version 3.5.1 (2018-07-02) -- "Feather Spray"
-
-## Version 
-0.1.0
-
-## Vignette
-To browse vignettes use:
-`browseVignettes("annoFuse")` 
