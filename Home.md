@@ -64,5 +64,5 @@
  
  Input : Filtered fusion calls annotated with reference gene and/or normal zscore 
  
- Output : Project specific filtered fusion calls optional [summary plot like ](https://github.com/d3b-center/annoFuse/blob/master/vignettes/output.pdf)
+ Output : Project specific filtered fusion calls optional [summary plot like ](https://github.com/d3b-center/annoFuse/blob/plot_rec_summary_vig/vignettes/Summary.pdf)
  
